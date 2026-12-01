@@ -1,6 +1,6 @@
 ## Selected projects
 
-<sub><sub><img width="32" alt="TuxBooks icon" src="https://github.com/user-attachments/assets/da01523c-b4a1-4237-8d4b-3d13ca2464e4"></sub></sub> **ExoShelf** <br> *PDF and ePUB library and reader for Linux.* <br> **·** [github.com/tuunanet/exoshelf](https://github.com/tuunanet/exoshelf) **·** [exoshelf.github.io](https://exoshelf.github.io/) **·** <br>
+**[ExoShelf](https://github.com/tuunanet/exoshelf)** **·** **[exoshelf.github.io](https://exoshelf.github.io/)** **·** *PDF and ePUB library and reader for Linux* <br>
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
