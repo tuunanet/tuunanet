@@ -15,4 +15,4 @@
 
 ## Other contributions
 
-**[XMMS Classic](https://github.com/tuunanet/xmms-classic)**: Fixing bugs and porting code to GTK4 in this fork of the classic XMMS 1.2.11 music player.
+**[XMMS Classic](https://xmms-classic.github.io/)**: Fixing bugs and porting code to GTK4 in this fork of the classic XMMS 1.2.11 music player.
