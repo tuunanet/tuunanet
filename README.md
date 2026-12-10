@@ -16,3 +16,4 @@
 ## About me
 
 - 6+ years of professional experience in various software engineering roles. Preparing to return to AI Engineering, so looking for my next job at the moment.
+I will soon start building AI related open source projects, because my passion projects are in good state now :)
