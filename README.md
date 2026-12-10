@@ -13,6 +13,6 @@
 
 - 6+ years of professional experience in various software engineering roles.
 
-## Other project contributions:
+## Other contributions
 
 **[XMMS Classic](https://github.com/tuunanet/xmms-classic)**: Fixing bugs and porting code to GTK4 in this fork of the classic XMMS 1.2.11 music player.
