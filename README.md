@@ -15,4 +15,4 @@
 
 ## About me
 
-- A generalist software engineer with 6+ years of professional experience in various roles. Pursuing my next role in the job market, interested in AI Engineer and AI Developer roles in particular.
+- A generalist software engineer with 6+ years of professional experience in various roles. Currently hunting for my next job, pursuing AI Engineer and AI Developer roles in particular.
