@@ -15,4 +15,7 @@
 
 ## About me
 
-- A generalist software engineer with 6+ years of professional experience in various roles. Currently hunting for my next job, pursuing AI Engineer and AI Developer roles in particular.
+- A software and AI engineer with 6+ years of professional experience. My educational background is in audio signal processing and I hold a master's degree specializing on those topics.
+- I was a member of the Audio Research Group in 2013-2019, implementing real-time sound event detection and audio enhancement research prototypes in industrial collaboration projects.
+- I also worked as an AI Engineer in Silo AI, got to do a few nice GenAI research prototypes.
+- Currently hunting for my next job, pursuing AI Engineer and AI Developer roles in particular. Some other AI related roles also could be a great match.
